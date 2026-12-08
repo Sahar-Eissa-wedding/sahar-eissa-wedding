@@ -1,0 +1,3 @@
+window.wedding = Object.freeze({
+  startsAt: '2026-12-22T19:00:00+03:30',
+});

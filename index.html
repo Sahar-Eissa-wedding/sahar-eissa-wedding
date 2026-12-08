@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#201c1a">
+  <meta name="description" content="دعوت‌نامهٔ جشن عروسی سحر و عیسی، سه‌شنبه ۱ دی ۱۴۰۵">
+  <title>دعوت‌نامهٔ عروسی سحر و عیسی</title>
+  <link rel="preload" href="media/nastaliq-names.png" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="wedding.js"></script>
+  <script defer src="turn.js"></script>
+  <script defer src="invitation.js"></script>
+</head>
+<body class="album" data-stage="cover">
+  <div class="backdrop" aria-hidden="true">
+    <img src="media/couple.webp" alt="" width="1024" height="1024" fetchpriority="high">
+  </div>
+  <main>
+    <section id="cover" aria-label="دعوت‌نامهٔ عروسی">
+      <a class="cover-link" href="#invitation" aria-label="باز کردن دعوت‌نامهٔ سحر و عیسی">
+        <span class="masthead">دعوت‌نامهٔ عروسی</span>
+        <span class="cover-type">
+          <span class="cover-names">
+            <img class="lettering" src="media/nastaliq-names.png" alt="سحر و عیسی" width="588" height="293">
+          </span>
+          <span class="cover-date">سه‌شنبه، یکم دی‌ماه ۱۴۰۵</span>
+        </span>
+        <span class="open-label">برای باز کردن، عکس را لمس کنید</span>
+      </a>
+    </section>
+    <article id="invitation" class="invite leaf" aria-labelledby="couple-names" hidden>
+      <a class="back-link" data-prev href="#cover">بازگشت به عکس</a>
+      <div class="invite-inner">
+        <h1 id="couple-names" tabindex="-1">
+          <img class="lettering" src="media/nastaliq-names.png" alt="سحر و عیسی" width="588" height="293">
+        </h1>
+        <blockquote class="poem">
+          <img class="lettering" src="media/nastaliq-verse.png" alt="عشق، بهانهٔ آغاز بود، بهانهٔ زیبای هم‌زیستن، و اینک وصال…" width="1242" height="1166">
+        </blockquote>
+        <p>دوست داریم شب عروسی‌مان کنارمان باشید.</p>
+        <p class="hosts">خانواده‌های خسروجردی و روشنی</p>
+        <time datetime="2026-12-22T19:00:00+03:30">سه‌شنبه، ۱ دی ۱۴۰۵ <span> | </span> ساعت ۱۹</time>
+        <section class="clock" aria-labelledby="countdown-heading">
+          <h2 id="countdown-heading">تا شب عروسی</h2>
+          <dl id="countdown" hidden>
+            <div><dt>روز</dt><dd data-unit="days"></dd></div>
+            <div><dt>ساعت</dt><dd data-unit="hours"></dd></div>
+            <div><dt>دقیقه</dt><dd data-unit="minutes"></dd></div>
+            <div><dt>ثانیه</dt><dd data-unit="seconds"></dd></div>
+          </dl>
+        </section>
+      </div>
+      <a class="next-link" data-next href="venue.html">ورق بعد <span>نشانی تالار</span></a>
+    </article>
+  </main>
+</body>
+</html>

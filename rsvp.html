@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#201c1a">
+  <link rel="preload" as="image" href="media/couple.webp">
+  <title>پاسخ به دعوت | عروسی سحر و عیسی</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="turn.js"></script>
+  <script defer src="sheets-rsvp.js"></script>
+  <script defer src="rsvp.js"></script>
+</head>
+<body class="album stationery" data-stage="rsvp">
+  <div class="backdrop" aria-hidden="true">
+    <img src="media/couple.webp" alt="" width="1024" height="1024" fetchpriority="high">
+  </div>
+  <main class="leaf letter-page">
+    <nav class="letter-nav" aria-label="صفحه‌های دعوت‌نامه">
+      <a href="index.html#invitation">دعوت‌نامه</a>
+      <a data-prev href="venue.html">بازگشت به نشانی تالار</a>
+    </nav>
+    <article class="letter">
+      <h1 class="reply-heading">شب عروسی کنارمان هستید؟</h1>
+      <form id="rsvp-form" novalidate>
+        <label for="guest-name">نام و نام خانوادگی</label>
+        <input id="guest-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="نام کامل شما" required>
+
+        <fieldset>
+          <legend>در جشن حضور دارید؟</legend>
+          <div class="rsvp-choices">
+            <label><input type="radio" name="attendance" value="yes" required><span>بله، می‌آیم</span></label>
+            <label><input type="radio" name="attendance" value="no" required><span>امکان حضور ندارم</span></label>
+          </div>
+        </fieldset>
+
+        <div id="party-size-field" hidden>
+          <label for="party-size">با احتساب خودتان، چند نفر می‌آیید؟</label>
+          <select id="party-size" name="partySize" disabled>
+            <option value="1">۱ نفر</option>
+            <option value="2">۲ نفر</option>
+            <option value="3">۳ نفر</option>
+            <option value="4">۴ نفر</option>
+          </select>
+        </div>
+
+        <button class="action action--primary rsvp-submit" type="submit">ثبت پاسخ</button>
+      </form>
+      <p class="form-status" id="form-status" role="status" hidden></p>
+    </article>
+  </main>
+</body>
+</html>
